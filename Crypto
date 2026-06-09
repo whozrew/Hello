@@ -1,5 +1,0 @@
-cd /workspace/app-c7yj56ftem0y/tasks/halol_crypto_ai
-git init && git add .
-git commit -m "Halol Crypto AI"
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
